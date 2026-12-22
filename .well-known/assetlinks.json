@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.personal.murmur",
+      "sha256_cert_fingerprints": ["D0:3A:64:DD:AB:F0:6C:F4:7F:7C:A4:DF:BC:4A:EA:D5:2A:D6:91:57:A7:40:67:3A:DB:ED:9B:84:5B:7D:B5:56"]
+    }
+  }
+]
